@@ -1,0 +1,5 @@
+{
+  "name": "ConceptClear AI",
+  "description": "An educational accessibility tool that converts complex visual data into simple, beginner-friendly explanations using Gemini AI.",
+  "requestFramePermissions": []
+}
